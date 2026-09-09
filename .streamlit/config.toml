@@ -1,0 +1,21 @@
+[client]
+# Deploy (Dağıt) butonu ve gereksiz toolbar öğelerini gizle
+toolbarMode = "minimal"
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+
+[browser]
+# Kullanım istatistiklerini kapat
+gatherUsageStats = false
+
+[theme]
+# Koyu lacivert tema
+base = "dark"
+primaryColor = "#7ea8e6"
+backgroundColor = "#0f1724"
+secondaryBackgroundColor = "#151e2d"
+textColor = "#c8d6e5"
+font = "sans serif"
